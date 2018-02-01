@@ -44,7 +44,7 @@ In order to ensure data consistency at the time of recovery of the main server n
 
 Note: You can specify more than `1` REPLICA setting. If `1`, the replica node is one, but if `2`, the replica node is two units.
 
-When increasing or decreasing server nodes of the cluster, the data held by each server node is automatically relocated. This function is called **Automatic Scaling** function. The auto-scale function is implemented using the same function as **Automatic Merge**.
+When increasing or decreasing server nodes of the cluster, the data held by each server node is automatically relocated. This function is called **Automatic Scaling** function. The Automatic Scaling function is implemented using the same function as **Automatic Merge**.
 
 ## Storage
  [`k2hash`](https://github.com/yahoojapan/k2hash/wiki) is a storage implementation of the `k2hdkc` clustering system. [`k2hash`](https://github.com/yahoojapan/k2hash/wiki) is greatly related to the functions of `k2hdkc`.
