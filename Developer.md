@@ -194,7 +194,7 @@ k2hdkc_set_debug_level_message();
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CHMPX"> For chmpx family(C I/F)
+### <a name="CHMPX"> For chmpx family(C I/F)
 This function group makes a persistent [chmpx](https://github.com/yahoojapan/chmpx) connection to use the k2hdkc library.
 The handle k2hdkc_chmpx_h returned in this function group is a handle that can be used with k2hdkc library C I/F.
 
@@ -254,7 +254,7 @@ chmpxhandle = K2HDKC_INVALID_HANDLE;        // force
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#LASTRESCODE"> Last Response Code family(C I/F)
+### <a name="LASTRESCODE"> Last Response Code family(C I/F)
 After using the C API of the k2hdkc library, you can obtain the response code of the API.  
 The response code is 64 bits, indicating the success/failure with the upper 32 bits, and the lower 32 bits(subcode) indicates the detailed error.  
 Macro is provided for error code discrimination(See k2hdkccomstructure.h).  
@@ -310,7 +310,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GET"> Get family(C I/F)
+### <a name="GET"> Get family(C I/F)
 This is a function group that obtains the value of the specified key from the cluster of k2hdkc.
 
 #### Format
@@ -439,7 +439,7 @@ free(pval);
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GETDIRECT"> Get Direct family(C I/F)
+### <a name="GETDIRECT"> Get Direct family(C I/F)
 This is a function group that obtains the value of the specified key from the cluster of k2hdkc.
 You can specify the position and size for the value to be acquired.
 
@@ -533,7 +533,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GETSUB"> Get Subkey family(C I/F)
+### <a name="GETSUB"> Get Subkey family(C I/F)
 This function specifies a key and obtains a list of Subkeys from a k2hdkc cluster.
 
 #### Format
@@ -669,7 +669,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GETATTR"> Get Attribute family(C I/F)
+### <a name="GETATTR"> Get Attribute family(C I/F)
 Function group that specifies a key and acquires an attribute from a k2hdkc cluster.
 
 #### Format
@@ -774,7 +774,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SET"> Set family(C I/F)
+### <a name="SET"> Set family(C I/F)
 Function group that specifies a key and set a value to a k2hdkc cluster.
 
 #### Format
@@ -862,7 +862,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SETDIRECT"> Set Direct family(C I/F)
+### <a name="SETDIRECT"> Set Direct family(C I/F)
 Function group that specifies a key, position/length of the value and set a value to a k2hdkc cluster.
 
 #### Format
@@ -931,7 +931,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SETSUB"> Set Subkey family(C I/F)
+### <a name="SETSUB"> Set Subkey family(C I/F)
 Function group that specifies a key, and set a subkey list to a k2hdkc cluster.
 
 #### Format
@@ -1000,7 +1000,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CLEARSUB"> Clear Subkey family(C I/F)
+### <a name="CLEARSUB"> Clear Subkey family(C I/F)
 Function group that specifies a key, and clear subkey list to a k2hdkc cluster.
 
 #### Format
@@ -1063,7 +1063,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#ADDSUB"> Add Subkey family(C I/F)
+### <a name="ADDSUB"> Add Subkey family(C I/F)
 Function group that specifies the parent key and the Subkey which is a child of the parent key, and set/create Subkey and value, and set Subkey into parent key's subkey list.
 
 #### Format
@@ -1155,7 +1155,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SETALL"> Set All family(C I/F)
+### <a name="SETALL"> Set All family(C I/F)
 Function group that specifies the key, and set/create all data(value/Subkey list/attribute).
 
 #### Format
@@ -1247,7 +1247,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#REMOVE"> Remove Key family(C I/F)
+### <a name="REMOVE"> Remove Key family(C I/F)
 Function group that specifies the key, and remove it with/without key's Subkeys.
 
 #### Format
@@ -1324,7 +1324,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#REMOVESUB"> Remove Subkey family(C I/F)
+### <a name="REMOVESUB"> Remove Subkey family(C I/F)
 Function group that specifies the parent key and Subkey, and remove Subkey.
 
 #### Format
@@ -1408,7 +1408,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#RENAME"> Rename Key family(C I/F)
+### <a name="RENAME"> Rename Key family(C I/F)
 Function group that specifies the key, and rename it.
 
 #### Format
@@ -1524,7 +1524,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#QUEUEPUSH"> Queue(KeyQUeue) Push family(C I/F)
+### <a name="QUEUEPUSH"> Queue(KeyQUeue) Push family(C I/F)
 Function group that specifies the queue, and push the data to it.
 
 #### Format
@@ -1640,7 +1640,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#QUEUEPOP"> Queue(KeyQUeue) Pop family(C I/F)
+### <a name="QUEUEPOP"> Queue(KeyQUeue) Pop family(C I/F)
 Function group that specifies the queue, and pop the data from it.
 
 #### Format
@@ -1756,7 +1756,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#QUEUEREMOVE"> Queue(KeyQUeue) Remove family(C I/F)
+### <a name="QUEUEREMOVE"> Queue(KeyQUeue) Remove family(C I/F)
 Function group that specifies the queue and count, and remove the specified number of data from it.
 
 #### Format
@@ -1861,7 +1861,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASINIT"> CAS(Compare And Swap) Initialize family(C I/F)
+### <a name="CASINIT"> CAS(Compare And Swap) Initialize family(C I/F)
 Function group that specifies the key, and initialize the key for operation CAS(Comapre And Swap).
 
 #### Format
@@ -1989,7 +1989,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASGET"> CAS(Compare And Swap) Get family(C I/F)
+### <a name="CASGET"> CAS(Compare And Swap) Get family(C I/F)
 Function group that specifies the key, and get the value for operation CAS(Comapre And Swap).
 
 #### Format
@@ -2118,7 +2118,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASSET"> CAS(Compare And Swap) Set family(C I/F)
+### <a name="CASSET"> CAS(Compare And Swap) Set family(C I/F)
 Function group that specifies the key, and when the value is as same as specified value, set the value for operation CAS(Comapre And Swap).
 
 #### Format
@@ -2248,7 +2248,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASINCDEC"> CAS(Compare And Swap) Increment/Decrement family(C I/F)
+### <a name="CASINCDEC"> CAS(Compare And Swap) Increment/Decrement family(C I/F)
 Function group that specifies the key, and increment/decrement the value for operation CAS(Comapre And Swap).
 
 #### Format
