@@ -193,7 +193,7 @@ k2hdkc_set_debug_level_message();
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CHMPX"> chmpx関連(C I/F)
+### <a name="CHMPX"> chmpx関連(C I/F)
 本関数群は、[chmpx](https://github.com/yahoojapan/chmpx)に永続的に接続してk2hdkcライブラリを利用する場合に必要となるchmpxへの接続を行います。
 本関数群で返されるk2hdkc_chmpx_hハンドルは、他のk2hdkcライブラリC APIで利用することができるハンドルです。
 
@@ -253,7 +253,7 @@ chmpxhandle = K2HDKC_INVALID_HANDLE;        // force
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#LASTRESCODE"> Last Response Code関連(C I/F)
+### <a name="LASTRESCODE"> Last Response Code関連(C I/F)
 k2hdkcライブラリのC APIを利用後、APIのレスポンスコードを取得することができます。
 レスポンスコードは、64ビットであり上位32ビットで成功、失敗を示し、下位32ビット（サブコード）で詳細なエラーコードを示しています。
 エラーコードの判別などには、マクロが準備されています。（k2hdkccomstructure.hを参照）
@@ -309,7 +309,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GET"> Get関連(C I/F)
+### <a name="GET"> Get関連(C I/F)
 k2hdkcクラスタからキーを指定して、値を取得する関数群です。
 
 #### 書式
@@ -436,7 +436,7 @@ free(pval);
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GETDIRECT"> Get Direct関連(C I/F)
+### <a name="GETDIRECT"> Get Direct関連(C I/F)
 k2hdkcクラスタからキーを指定して、値を取得する関数群です。
 
 #### 書式
@@ -528,7 +528,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GETSUB"> Get Subkey関連(C I/F)
+### <a name="GETSUB"> Get Subkey関連(C I/F)
 k2hdkcクラスタからキーを指定して、Subkeyリストを取得する関数群です。
 
 #### 書式
@@ -660,7 +660,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#GETATTR"> Get Attribute関連(C I/F)
+### <a name="GETATTR"> Get Attribute関連(C I/F)
 k2hdkcクラスタからキーを指定して、属性（Attribute）を取得する関数群です。
 
 #### 書式
@@ -764,7 +764,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SET"> Set関連(C I/F)
+### <a name="SET"> Set関連(C I/F)
 k2hdkcクラスタからキーを指定して、値を設定する関数群です。
 
 #### 書式
@@ -852,7 +852,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SETDIRECT"> Set Direct関連(C I/F)
+### <a name="SETDIRECT"> Set Direct関連(C I/F)
 k2hdkcクラスタからキーを指定して、値を設定する関数群です。
 
 #### 書式
@@ -921,7 +921,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SETSUB"> Set Subkey関連(C I/F)
+### <a name="SETSUB"> Set Subkey関連(C I/F)
 k2hdkcクラスタからキーを指定して、サブキーリストを設定する関数群です。
 
 #### 書式
@@ -990,7 +990,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CLEARSUB"> Clear Subkey関連(C I/F)
+### <a name="CLEARSUB"> Clear Subkey関連(C I/F)
 k2hdkcクラスタからキーを指定して、サブキーリストをクリアする関数群です。
 
 #### 書式
@@ -1053,7 +1053,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#ADDSUB"> Add Subkey関連(C I/F)
+### <a name="ADDSUB"> Add Subkey関連(C I/F)
 k2hdkcクラスタから親キー、サブキーを指定して、サブキーの作成・設定する関数群です。
 
 #### 書式
@@ -1145,7 +1145,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#SETALL"> Set All関連(C I/F)
+### <a name="SETALL"> Set All関連(C I/F)
 k2hdkcクラスタからキーを指定して、値を設定する関数群です。
 
 #### 書式
@@ -1237,7 +1237,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#REMOVE"> Remove Key関連(C I/F)
+### <a name="REMOVE"> Remove Key関連(C I/F)
 k2hdkcクラスタからキーを指定して、キー（およびキーに属するサブキー）を削除する関数群です。
 
 #### 書式
@@ -1314,7 +1314,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#REMOVESUB"> Remove Subkey関連(C I/F)
+### <a name="REMOVESUB"> Remove Subkey関連(C I/F)
 k2hdkcクラスタから親キーを指定して、サブキーを削除する関数群です。
 
 #### 書式
@@ -1398,7 +1398,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#RENAME"> Rename Key関連(C I/F)
+### <a name="RENAME"> Rename Key関連(C I/F)
 k2hdkcクラスタからキーを指定して、キーをリネームする関数群です。
 
 #### 書式
@@ -1514,7 +1514,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#QUEUEPUSH"> Queue(KeyQUeue) Push関連(C I/F)
+### <a name="QUEUEPUSH"> Queue(KeyQUeue) Push関連(C I/F)
 k2hdkcクラスタからキューを指定して、キューにPUSHする関数群です。
 
 #### 書式
@@ -1630,7 +1630,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#QUEUEPOP"> Queue(KeyQUeue) Pop関連(C I/F)
+### <a name="QUEUEPOP"> Queue(KeyQUeue) Pop関連(C I/F)
 k2hdkcクラスタからキューを指定して、キューからPOPする関数群です。
 
 #### 書式
@@ -1746,7 +1746,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#QUEUEREMOVE"> Queue(KeyQUeue) Remove関連(C I/F)
+### <a name="QUEUEREMOVE"> Queue(KeyQUeue) Remove関連(C I/F)
 k2hdkcクラスタからキューを指定して、キューから指定した数蓄積データを削除する関数群です。
 
 #### 書式
@@ -1850,7 +1850,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASINIT"> CAS(Compare And Swap) Init関連(C I/F)
+### <a name="CASINIT"> CAS(Compare And Swap) Init関連(C I/F)
 k2hdkcクラスタにキー名を指定して、そのキーをCAS（Comapre And Swap）コマンドとして利用できるように初期化する関数群です。
 
 #### 書式
@@ -1978,7 +1978,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASGET"> CAS(Compare And Swap) Get関連(C I/F)
+### <a name="CASGET"> CAS(Compare And Swap) Get関連(C I/F)
 k2hdkcクラスタにキー名を指定して、そのキーの値を取得する関数群です。
 
 #### 書式
@@ -2106,7 +2106,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASSET"> CAS(Compare And Swap) Set関連(C I/F)
+### <a name="CASSET"> CAS(Compare And Swap) Set関連(C I/F)
 k2hdkcクラスタにキー名と期待する値を指定して、期待する値と同じであれば、新たな値でキーの値を設定する関数群です。
 
 #### 書式
@@ -2236,7 +2236,7 @@ if(!result){
 <!-- -----------------------------------------------------------　-->
 ***
 
-### <a name="#CASINCDEC"> CAS(Compare And Swap) Increment/Decrement関連(C I/F)
+### <a name="CASINCDEC"> CAS(Compare And Swap) Increment/Decrement関連(C I/F)
 k2hdkcクラスタにキー名を指定して、その値をインクリメント/デクリメントする関数群です。
 
 #### 書式
