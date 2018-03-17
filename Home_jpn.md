@@ -1,5 +1,5 @@
 # k2hdkcとはなんですか？ [![To English](jp.png "Home")](Home)
-k2hdkc（**k2**hash based **d**istributed **k**vs **c**luster）は、Yahoo! JAPANオリジナルのNoSQL（key value store）ライブラリk2hashをベースとしたオープンソースの分散KVS（Key Value Store）です。
+k2hdkc（**k2h**ash based **d**istributed **k**vs **c**luster）は、Yahoo! JAPANオリジナルのNoSQL（key value store）ライブラリk2hashをベースとしたオープンソースの分散KVS（Key Value Store）です。
 
 # 背景
 Yahoo! JAPANではさまざまな分散KVS製品を使っていますが、`k2hdkc`は、[`k2hash`](https://github.com/yahoojapan/k2hash/wiki)をベースに、高速、高可用性、拡張性、低メンテナンスコストなどを目的として開発されました。`k2hdkc`という分散KVSを作ることで、[`k2hash`](https://github.com/yahoojapan/k2hash/wiki) の性能と[`chmpx`](https://github.com/yahoojapan/chmpx/wiki) のスケーラビリティと冗長性を維持しつつ、運用コストをさげることにも成功しました。[`k2hash`](https://github.com/yahoojapan/k2hash/wiki) と[`chmpx`](https://github.com/yahoojapan/chmpx/wiki) は、2016年にすでにオープンソース化されている製品です。
