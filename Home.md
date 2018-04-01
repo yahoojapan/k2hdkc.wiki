@@ -2,11 +2,11 @@
 k2hdkc(**k2h**ash based **d**istributed **k**vs **c**luster) is a free and open-source distributed KVS(Key Value Store) clustering system created in Yahoo! JAPAN.
 
 # Background
-After years of using various distributed KVS products in Yahoo JAPAN, we need to improve performance and enhance availability, scalability and ease of use. Therefore, we have developed the `k2hdkc` and succeeded in reducing the operational cost while maintaining the performance of [`k2hash`](https://github.com/yahoojapan/k2hash/wiki) and the scalability and availability of [`chmpx`](https://github.com/yahoojapan/chmpx/wiki). We have already open-sourced [`k2hash`](https://github.com/yahoojapan/k2hash/wiki) and [`chmpx`](https://github.com/yahoojapan/chmpx/wiki) which are the heart of `k2hdkc` in 2016.
+After years of using various distributed KVS products in Yahoo! JAPAN, we need to improve performance and enhance availability, scalability and ease of use. Therefore, we have developed the `k2hdkc` and succeeded in reducing the operational cost while maintaining the performance of [`k2hash`](https://github.com/yahoojapan/k2hash/wiki) and the scalability and availability of [`chmpx`](https://github.com/yahoojapan/chmpx/wiki). We have already open-sourced [`k2hash`](https://github.com/yahoojapan/k2hash/wiki) and [`chmpx`](https://github.com/yahoojapan/chmpx/wiki)  in 2016 which are the heart of `k2hdkc`.
 * [`k2hash`](https://github.com/yahoojapan/k2hash/wiki)  
 The key-value store library for handling lots of key, large data size, high performance and many original function.
 * [`chmpx`](https://github.com/yahoojapan/chmpx/wiki)  
-The data exchange through networks with each node by MQ with consistent hashing system.
+The data exchange through networks with each node by POSIX Message Queue(MQ) with consistent hashing system.
 
 # Overview
 More than one server node becomes one `k2hdkc` cluster. Server nodes in the cluster communicate with the client application using a driver library program that implements the `k2hdkc` API.
